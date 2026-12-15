@@ -4,7 +4,7 @@ Módulo para Foundry VTT com exploração diária, encontros por nível, desafio
 
 ## Instalação
 
-Em **Módulos Adicionais → Instalar Módulo**, use o manifesto depois da publicação da primeira release.
+Em **Módulos Adicionais → Instalar Módulo**, cole a URL do manifesto abaixo.
 
 ```text
 https://raw.githubusercontent.com/DMArkhron/Arkhron---Encounter-Enemies/main/module.json
