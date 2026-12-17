@@ -1,22 +1,21 @@
 {
   "id": "arkhron-encounter-enemies",
   "title": "Arkhron - Encounter & Enemies",
-  "description": "Exploração diária, perigos, encontros, desafios e pontos de interesse para Grim Hollow.",
-  "version": "1.0.1",
+  "description": "Explora��o di�ria, perigos, encontros, desafios e pontos de interesse para Grim Hollow.",
+  "version": "1.0.2",
   "authors": [
     {
       "name": "DM Arkhron"
     }
   ],
   "compatibility": {
-    "minimum": "13.347",
-    "verified": "14.370",
+    "minimum": "13.341",
     "maximum": "14"
   },
   "packs": [
     {
       "name": "encontros-macros",
-      "label": "Grim Hollow — Macros",
+      "label": "Grim Hollow - Macros",
       "path": "packs/encontros-macros",
       "type": "Macro",
       "system": "dnd5e",
@@ -27,7 +26,7 @@
     },
     {
       "name": "encontros-tabelas",
-      "label": "Grim Hollow — Tabelas",
+      "label": "Grim Hollow - Tabelas",
       "path": "packs/encontros-tabelas",
       "type": "RollTable",
       "system": "dnd5e",
@@ -50,7 +49,7 @@
   "styles": [],
   "url": "https://github.com/DMArkhron/Arkhron---Encounter-Enemies",
   "manifest": "https://raw.githubusercontent.com/DMArkhron/Arkhron---Encounter-Enemies/main/module.json",
-  "download": "https://github.com/DMArkhron/Arkhron---Encounter-Enemies/releases/download/v1.0.1/Arkhron-Encounter-and-Enemies-v1.0.1.zip",
+  "download": "https://github.com/DMArkhron/Arkhron---Encounter-Enemies/releases/download/v1.0.2/arkhron-encounter-enemies-v1.0.2.zip",
   "esmodules": [
     "scripts/main.js"
   ]
