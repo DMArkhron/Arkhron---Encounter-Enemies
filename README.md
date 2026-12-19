@@ -1,5 +1,7 @@
 # Arkhron - Encounter & Enemies
 
+[Português (Brasil)](README.md) · [English](README-EN.md) · [Español](README-ES.md) · [Русский](README-RU.md) · [Deutsch](README-DE.md) · [Français](README-FR.md) · [Italiano](README-IT.md)
+
 Módulo para Foundry VTT com exploração diária, encontros por nível, desafios regionais, pontos de interesse, perigos e ferimentos de Grim Hollow.
 
 ## Instalação
