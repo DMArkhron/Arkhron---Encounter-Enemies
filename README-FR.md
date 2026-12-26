@@ -4,26 +4,43 @@
 
 ## Présentation
 
-Tables de rencontres, de défis régionaux et de points d’intérêt.
+Préparez l’exploration quotidienne de vos campagnes **Grim Hollow** pour **D&D5e** dans Foundry VTT. Le module rassemble des macros et des tables aléatoires pour les voyages sur carte hexagonale, avec des rencontres par niveau, des défis régionaux et des points d’intérêt.
+
+- **Danger régional** — Lancez un d10 dans une zone relativement sûre, un d8 dans les terres sauvages ou un d6 en région hostile. Le résultat indique un danger, un présage ou une progression sans incident.
+- **Règles de campagne** — Consultez le journal d’exploration et utilisez la table des blessures lorsque la règle s’applique.
 
 ## Installation
 
-Dans l’écran de configuration de Foundry, ouvrez **Modules complémentaires → Installer un module**, collez l’URL ci-dessous et installez le module. Activez-le ensuite dans votre monde.
+Dans **Modules complémentaires → Installer un module**, collez l’URL du manifeste ci-dessous. Activez ensuite le module dans votre monde.
 
 ```text
-https://raw.githubusercontent.com/DMArkhron/Arkhron---Encounter-Enemies/main/module.json
+https://raw.githubusercontent.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/main/module.json
 ```
 
 ## Compatibilité
 
-- Version publiée **1.0.2**
-- Foundry VTT **13.341 à V14**
+- Version publiée **1.0.3**
+- Foundry VTT **V13 / V14**
+
+Les compendiums sont destinés à D&D5e et fonctionnent sans Calendaria.
+
+## Premiers pas
+
+Activez le module et connectez-vous en tant que MJ. Dans **Compendiums**, ouvrez le dossier **Arkhron - Encounter & Enemies** pour consulter ou importer **Grim Hollow - Macros** et **Grim Hollow - Tabelas** (tables).
+
+Le module crée dans le monde le journal des règles, les tables de danger et de blessures, ainsi que les macros de consultation et de danger. Pour la macro de danger, choisissez si le résultat apparaît dans le chat pour le MJ seul ou pour tout le monde.
+
+## Migration depuis Climate
+
+À la connexion du MJ, le module met à jour les macros importées qui utilisent encore leurs commandes d’origine. Les documents existants et l’identifiant `arkhron-encounter-enemies` sont conservés.
 
 ## Liens
 
-- [Archive ZIP](https://github.com/DMArkhron/Arkhron---Encounter-Enemies/releases/download/v1.0.2/arkhron-encounter-enemies-v1.0.2.zip)
-- [GitHub Releases](https://github.com/DMArkhron/Arkhron---Encounter-Enemies/releases)
-- [Problèmes et suggestions](https://github.com/DMArkhron/Arkhron---Encounter-Enemies/issues)
+- [Archive ZIP](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases/download/v1.0.3/arkhron-encounter-enemies-v1.0.3.zip)
+- [Versions](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases)
+- [Problèmes et suggestions](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/issues)
+
+Développé par **DM Arkhron**.
 
 ## Licence
 

@@ -2,21 +2,43 @@
 
 [Português (Brasil)](README.md) · [English](README-EN.md) · [Español](README-ES.md) · [Русский](README-RU.md) · [Deutsch](README-DE.md) · [Français](README-FR.md) · [Italiano](README-IT.md)
 
-Módulo para Foundry VTT com exploração diária, encontros por nível, desafios regionais, pontos de interesse, perigos e ferimentos de Grim Hollow.
+## Visão geral
+
+Prepare a exploração diária em campanhas de **Grim Hollow** para **D&D5e** no Foundry VTT. O módulo reúne macros e tabelas roláveis para viagens por hexágonos, com encontros por nível, desafios regionais e pontos de interesse.
+
+- **Perigo por região:** role d10 em áreas relativamente seguras, d8 nos ermos ou d6 em regiões hostis. O resultado pode indicar perigo, presságio ou avanço tranquilo.
+- **Regras de campanha:** consulte o diário de exploração e use a tabela de ferimentos quando a regra for aplicável.
 
 ## Instalação
 
-Em **Módulos Adicionais → Instalar Módulo**, cole a URL do manifesto abaixo.
+Em **Módulos Adicionais → Instalar Módulo**, cole a URL do manifesto abaixo. Depois, ative o módulo no mundo.
 
 ```text
-https://raw.githubusercontent.com/DMArkhron/Arkhron---Encounter-Enemies/main/module.json
+https://raw.githubusercontent.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/main/module.json
 ```
 
-Os compêndios são destinados ao sistema D&D5e. O manifesto declara suporte ao Foundry V13.347+ e à V14. O módulo não requer o Calendaria.
+## Compatibilidade
+
+- Versão publicada **1.0.3**
+- Foundry VTT **V13 / V14**
+
+Os compêndios são para D&D5e e funcionam sem Calendaria.
+
+## Como usar
+
+Ative o módulo e entre como mestre. Abra a pasta **Arkhron - Encounter & Enemies** em **Compêndios** para consultar ou importar os pacotes **Grim Hollow - Macros** e **Grim Hollow - Tabelas**.
+
+O módulo cria no mundo o diário de regras, as tabelas de perigo e ferimentos e as macros de consulta e perigo. Ao rolar a macro de perigo, escolha entre exibir o resultado só ao mestre ou a todos no chat.
 
 ## Migração do Climate
 
-Abra o mundo como mestre para atualizar as macros importadas com o comando original. Os documentos existentes e o ID `arkhron-encounter-enemies` são preservados.
+Ao entrar como mestre, o módulo atualiza as macros importadas que ainda usam o comando original. Os documentos existentes e o ID `arkhron-encounter-enemies` são preservados.
+
+## Links
+
+- [Pacote ZIP](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases/download/v1.0.3/arkhron-encounter-enemies-v1.0.3.zip)
+- [Releases](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases)
+- [Problemas e sugestões](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/issues)
 
 Desenvolvido por **DM Arkhron**.
 

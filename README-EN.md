@@ -4,26 +4,43 @@
 
 ## Overview
 
-Tables for encounters, regional challenges and points of interest.
+Prepare daily exploration for **Grim Hollow** campaigns using **D&D5e** in Foundry VTT. The module provides macros and rollable tables for hex travel, with encounters by level, regional challenges, and points of interest.
+
+- **Regional danger:** roll a d10 in relatively safe areas, a d8 in the wilderness, or a d6 in hostile regions. Results are danger, an omen, or uneventful travel.
+- **Campaign rules:** consult the exploration journal and use the injuries table when the rule applies.
 
 ## Installation
 
-On the Foundry setup screen, open **Add-on Modules → Install Module**, paste the URL below and install. Then enable the module in your world.
+In **Add-on Modules → Install Module**, paste the manifest URL below. Then enable the module in your world.
 
 ```text
-https://raw.githubusercontent.com/DMArkhron/Arkhron---Encounter-Enemies/main/module.json
+https://raw.githubusercontent.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/main/module.json
 ```
 
 ## Compatibility
 
-- Published version **1.0.2**
-- Foundry VTT **13.341 through V14**
+- Published version **1.0.3**
+- Foundry VTT **V13 / V14**
+
+The compendiums are for D&D5e and work without Calendaria.
+
+## Getting started
+
+Enable the module and sign in as GM. Open **Arkhron - Encounter & Enemies** in **Compendiums** to browse or import **Grim Hollow - Macros** and **Grim Hollow - Tabelas** (tables).
+
+The module creates the rules journal, danger and injury tables, and reference and danger macros in the world. When running the danger macro, choose whether the result appears in chat for the GM only or everyone.
+
+## Migrating from Climate
+
+When the GM joins, the module updates imported macros that still use their original commands. Existing documents and the `arkhron-encounter-enemies` ID are preserved.
 
 ## Links
 
-- [ZIP package](https://github.com/DMArkhron/Arkhron---Encounter-Enemies/releases/download/v1.0.2/arkhron-encounter-enemies-v1.0.2.zip)
-- [GitHub Releases](https://github.com/DMArkhron/Arkhron---Encounter-Enemies/releases)
-- [Issues and suggestions](https://github.com/DMArkhron/Arkhron---Encounter-Enemies/issues)
+- [ZIP package](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases/download/v1.0.3/arkhron-encounter-enemies-v1.0.3.zip)
+- [Releases](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases)
+- [Issues and suggestions](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/issues)
+
+Developed by **DM Arkhron**.
 
 ## License
 
