@@ -1,15 +1,30 @@
-# Arkhron - Encounter & Enemies
+# ⚔️ Arkhron — Encounter & Enemies — Foundry VTT
 
 [Português (Brasil)](README.md) · [English](README-EN.md) · [Español](README-ES.md) · [Русский](README-RU.md) · [Deutsch](README-DE.md) · [Français](README-FR.md) · [Italiano](README-IT.md)
 
-## Übersicht
-
 Bereite die tägliche Erkundung für **Grim Hollow**-Kampagnen mit **D&D5e** in Foundry VTT vor. Das Modul bietet Makros und Würfeltabellen für Reisen auf Hexkarten, mit Begegnungen nach Stufe, regionalen Herausforderungen und besonderen Orten.
 
-- **Regionale Gefahren:** Würfle W10 in relativ sicheren Gebieten, W8 in der Wildnis oder W6 in feindlichen Regionen. Das Ergebnis ist eine Gefahr, ein Omen oder eine ereignislose Weiterreise.
-- **Kampagnenregeln:** Schlage im Erkundungsjournal nach und verwende die Verletzungstabelle, wenn die Regel greift.
+## ✨ Warum dieses Modul?
 
-## Installation
+Leite Reisen auf Hexkarten mit fertigen Tabellen für Ereignisse unterwegs und Makros für die Würfe am Spieltisch.
+
+## 🎯 Wichtigste Funktionen
+
+- 🎲 **Begegnungen nach Stufe** — Wähle Begegnungen passend zur Gruppenstufe und nutze Tabellen für regionale Herausforderungen und besondere Orte.
+- 🧭 **Regionale Gefahren:** Würfle W10 in relativ sicheren Gebieten, W8 in der Wildnis oder W6 in feindlichen Regionen. Das Ergebnis ist eine Gefahr, ein Omen oder eine ereignislose Weiterreise.
+- 🩹 **Kampagnenregeln:** Schlage im Erkundungsjournal nach und verwende die Verletzungstabelle, wenn die Regel greift.
+
+## ⚙️ Kompatibilität
+
+| Voraussetzung | Version |
+| --- | --- |
+| Foundry VTT | V13 / V14 |
+| Arkhron — Encounter & Enemies | 1.0.3 |
+| Kompendien | D&D5e |
+
+Die Kompendien sind für D&D5e und funktionieren ohne Calendaria.
+
+## 📦 Installation
 
 Füge unter **Zusatzmodule → Modul installieren** die folgende Manifest-URL ein. Aktiviere danach das Modul in deiner Welt.
 
@@ -17,28 +32,31 @@ Füge unter **Zusatzmodule → Modul installieren** die folgende Manifest-URL ei
 https://raw.githubusercontent.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/main/module.json
 ```
 
-## Kompatibilität
+### Manuelle Installation
 
-- Veröffentlichte Version **1.0.3**
-- Foundry VTT **V13 / V14**
+1. Lade das [ZIP der Version 1.0.3](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases/download/v1.0.3/arkhron-encounter-enemies-v1.0.3.zip) herunter.
+2. Schließe Foundry und entpacke die Dateien nach `Data/modules/arkhron-encounter-enemies`.
+3. Prüfe, ob das Manifest hier liegt: `Data/modules/arkhron-encounter-enemies/module.json`.
+4. Öffne Foundry und aktiviere das Modul in deiner Spielwelt.
 
-Die Kompendien sind für D&D5e und funktionieren ohne Calendaria.
+## 🎮 Erste Schritte
 
-## Erste Schritte
+- Aktiviere das Modul und melde dich als Spielleitung an. Öffne **Arkhron - Encounter & Enemies** unter **Kompendien**, um **Grim Hollow - Macros** und **Grim Hollow - Tabelas** (Tabellen) einzusehen oder zu importieren.
+- Das Modul erstellt das Regeljournal, Tabellen für Gefahren und Verletzungen sowie Nachschlage- und Gefahrenmakros in der Welt. Beim Gefahrenmakro kannst du das Ergebnis im Chat nur der Spielleitung oder allen anzeigen.
 
-Aktiviere das Modul und melde dich als Spielleitung an. Öffne **Arkhron - Encounter & Enemies** unter **Kompendien**, um **Grim Hollow - Macros** und **Grim Hollow - Tabelas** (Tabellen) einzusehen oder zu importieren.
-
-Das Modul erstellt das Regeljournal, Tabellen für Gefahren und Verletzungen sowie Nachschlage- und Gefahrenmakros in der Welt. Beim Gefahrenmakro kannst du das Ergebnis im Chat nur der Spielleitung oder allen anzeigen.
-
-## Migration von Climate
+### Migration von Climate
 
 Wenn sich die Spielleitung anmeldet, aktualisiert das Modul importierte Makros, die noch ihre ursprünglichen Befehle verwenden. Vorhandene Dokumente und die ID `arkhron-encounter-enemies` bleiben erhalten.
 
-## Links
+## 🔄 Updates
 
-- [ZIP-Paket](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases/download/v1.0.3/arkhron-encounter-enemies-v1.0.3.zip)
-- [Versionen](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases)
-- [Fehler und Vorschläge](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/issues)
+Wähle **Aktualisieren** unter **Zusatzmodule** im Foundry-Startbildschirm. Die Versionshinweise findest du auf der [Release-Seite](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/releases).
+
+## 🐛 Fehler und Vorschläge
+
+Erstelle ein [Issue](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies/issues) und gib die Versionen von Foundry, Spielsystem und Modul, die Schritte zur Reproduktion und möglichst einen Screenshot oder eine Konsolenmeldung an.
+
+## 👤 Mitwirkende
 
 Entwickelt von **DM Arkhron**.
 
